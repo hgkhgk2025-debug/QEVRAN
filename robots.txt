@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your live production domain before deploying
+Sitemap: https://qevran.com/sitemap.xml
